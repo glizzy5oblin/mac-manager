@@ -11,6 +11,7 @@
   <img alt="one dependency: rich" src="https://img.shields.io/badge/dependencies-rich-00a888?style=flat-square">
   <img alt="panel: vanilla ES modules, no build step" src="https://img.shields.io/badge/panel-vanilla%20JS%20%C2%B7%20no%20build%20step-e76624?style=flat-square&logo=javascript&logoColor=white">
   <img alt="152 tests" src="https://img.shields.io/badge/tests-152%20passing-0aac23?style=flat-square&logo=pytest&logoColor=white">
+  <img alt="license: all rights reserved" src="https://img.shields.io/badge/license-all%20rights%20reserved-555555?style=flat-square">
 </p>
 
 <p align="center">
@@ -25,6 +26,7 @@
   <a href="#the-web-panel">The web panel</a> ·
   <a href="#how-it-fits-together">How it fits together</a> ·
   <a href="#security-model">Security model</a> ·
+  <a href="#license">License</a> ·
   <a href="https://github.com/glizzy5oblin/mac-manager/releases">Releases</a>
 </p>
 
@@ -261,6 +263,12 @@ flowchart LR
 > - **Cleartext HTTP on the LAN.** The daemons use plain HTTP, so someone sniffing your Wi-Fi can read the token. Use `macctl panel --tunnel`, which goes over SSH. The CLI falls back to SSH with `--via ssh`.
 > - **The token is a root password.** Anyone who has it can open a root shell in the panel's Terminal, or edit any file through Files as root. Keep it secret, and rotate it with `macctl daemon token --rotate --yes` if it leaks.
 > - **The user account is effectively root.** The root daemon runs code from the user-owned `~/.macctl/src`. That is how it gives root without a sudo password, so anyone who can write as the Mac user can become root.
+
+## License
+
+Copyright © 2026 glizzy5oblin. **All rights reserved.**
+
+macctl is not open source. Its source code is not published, and no license is granted to copy, modify, redistribute or sublicense it or its releases.
 
 <p align="center">
   <br>
