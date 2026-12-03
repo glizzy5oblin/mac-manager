@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="macctl: a headless control center for your Mac">
+<defs>
+  <linearGradient id="ig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b95f2"/><stop offset="1" stop-color="#1b64be"/></linearGradient>
+  <radialGradient id="glowA" cx="0.18" cy="0.35" r="0.55"><stop offset="0" stop-color="#338ced" stop-opacity=".34"/><stop offset="1" stop-color="#338ced" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx="0.85" cy="0.9" r="0.5"><stop offset="0" stop-color="#9887ef" stop-opacity=".22"/><stop offset="1" stop-color="#9887ef" stop-opacity="0"/></radialGradient>
+  <linearGradient id="cpuFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#338ced" stop-opacity=".45"/><stop offset="1" stop-color="#338ced" stop-opacity="0"/></linearGradient>
+  <linearGradient id="word" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b9d8fb"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity=".055"/></pattern>
+  <clipPath id="frame"><rect width="1280" height="380" rx="18"/></clipPath>
+  <filter id="lift" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#338ced" flood-opacity=".45"/></filter>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1280" height="380" fill="#0c0e13"/>
+  <rect width="1280" height="380" fill="url(#dots)"/>
+  <rect width="1280" height="380" fill="url(#glowA)"/>
+  <rect width="1280" height="380" fill="url(#glowB)"/>
+<g transform="translate(64 78) scale(1.4375)" filter="url(#lift)">
+    <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#ig)"/>
+    <rect x="12" y="15" width="40" height="27" rx="4" fill="none" stroke="#fff" stroke-width="3.5"/>
+    <path d="M19 24l5 4-5 4M28 33h9" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M24 50h16M32 42v8" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+<text x="178" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="78" font-weight="800" fill="url(#word)" text-anchor="start" letter-spacing="-2">macctl</text>
+<text x="66" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#efefef" text-anchor="start">A headless control center for your MacBook.</text>
+<text x="66" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#9c9c9c" text-anchor="start">One CLI and a live web panel, over SSH and a token-protected daemon.</text>
+<rect x="66" y="270" width="55" height="28" rx="14" fill="#338ced" fill-opacity=".14" stroke="#338ced" stroke-opacity=".55"/>
+<circle cx="79" cy="284" r="3.5" fill="#338ced"/>
+<text x="88" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">CLI</text>
+<rect x="131.2" y="270" width="106" height="28" rx="14" fill="#00a888" fill-opacity=".14" stroke="#00a888" stroke-opacity=".55"/>
+<circle cx="144.2" cy="284" r="3.5" fill="#00a888"/>
+<text x="153" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Web panel</text>
+<rect x="246.8" y="270" width="122" height="28" rx="14" fill="#e76624" fill-opacity=".14" stroke="#e76624" stroke-opacity=".55"/>
+<circle cx="259.8" cy="284" r="3.5" fill="#e76624"/>
+<text x="269" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">Root daemon</text>
+<rect x="379.20000000000005" y="270" width="131" height="28" rx="14" fill="#9887ef" fill-opacity=".14" stroke="#9887ef" stroke-opacity=".55"/>
+<circle cx="392.20000000000005" cy="284" r="3.5" fill="#9887ef"/>
+<text x="401" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">SSH fallback</text>
+<rect x="520.0" y="270" width="139" height="28" rx="14" fill="#53c556" fill-opacity=".14" stroke="#53c556" stroke-opacity=".55"/>
+<circle cx="533.0" cy="284" r="3.5" fill="#53c556"/>
+<text x="542" y="289" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#efefef" text-anchor="start">No build step</text>
+<g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">
+    <text x="66" y="338" fill="#53c556" font-weight="700">❯</text>
+    <text x="86" y="338" fill="#efefef">macctl panel --tunnel --open</text>
+    <rect x="362" y="324" width="9" height="18" fill="#efefef"><animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></rect>
+  </g>
+<g filter="url(#shadow)"><rect x="760" y="40" width="470" height="300" rx="12" fill="#10131a" stroke="#323846" stroke-opacity=".9"/></g>
+<path d="M772,40 h446 a12,12 0 0 1 12,12 v26 h-470 v-26 a12,12 0 0 1 12,-12z" fill="#191d26"/>
+<circle cx="780" cy="59" r="5.5" fill="#ff5f57"/>
+<circle cx="798" cy="59" r="5.5" fill="#febc2e"/>
+<circle cx="816" cy="59" r="5.5" fill="#28c840"/>
+<text x="995.0" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9c9c9c" text-anchor="middle">demo-air · Overview</text>
+<circle cx="1148" cy="59" r="4" fill="#0aac23"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="1158" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9c9c9c" text-anchor="start">user + root</text>
+<rect x="776" y="94" width="438" height="118" rx="12" fill="#13161d" stroke="#323846" stroke-opacity=".9"/>
+<text x="790" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9c9c9c" text-anchor="start">CPU</text>
+<text x="790" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#efefef" text-anchor="start">38%</text>
+<text x="856" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#6b7180" text-anchor="start">10 cores · load 2.31</text>
+<path d="M790.0,183.1 C795.9,183.1 795.9,178.2 801.7,178.2 C807.6,178.2 807.6,170.8 813.4,170.8 C819.3,170.8 819.3,173.7 825.1,173.7 C831.0,173.7 831.0,172.2 836.9,172.2 C842.7,172.2 842.7,176.0 848.6,176.0 C854.4,176.0 854.4,180.2 860.3,180.2 C866.1,180.2 866.1,177.8 872.0,177.8 C877.9,177.8 877.9,180.5 883.7,180.5 C889.6,180.5 889.6,177.5 895.4,177.5 C901.3,177.5 901.3,181.4 907.1,181.4 C913.0,181.4 913.0,184.9 918.9,184.9 C924.7,184.9 924.7,188.0 930.6,188.0 C936.4,188.0 936.4,190.4 942.3,190.4 C948.1,190.4 948.1,198.1 954.0,198.1 C959.9,198.1 959.9,197.0 965.7,197.0 C971.6,197.0 971.6,190.8 977.4,190.8 C983.3,190.8 983.3,183.7 989.1,183.7 C995.0,183.7 995.0,181.7 1000.9,181.7 C1006.7,181.7 1006.7,180.3 1012.6,180.3 C1018.4,180.3 1018.4,175.7 1024.3,175.7 C1030.1,175.7 1030.1,182.3 1036.0,182.3 C1041.9,182.3 1041.9,176.6 1047.7,176.6 C1053.6,176.6 1053.6,178.6 1059.4,178.6 C1065.3,178.6 1065.3,176.4 1071.1,176.4 C1077.0,176.4 1077.0,173.5 1082.9,173.5 C1088.7,173.5 1088.7,171.0 1094.6,171.0 C1100.4,171.0 1100.4,169.4 1106.3,169.4 C1112.1,169.4 1112.1,178.5 1118.0,178.5 C1123.9,178.5 1123.9,182.0 1129.7,182.0 C1135.6,182.0 1135.6,187.2 1141.4,187.2 C1147.3,187.2 1147.3,192.1 1153.1,192.1 C1159.0,192.1 1159.0,191.2 1164.9,191.2 C1170.7,191.2 1170.7,192.8 1176.6,192.8 C1182.4,192.8 1182.4,190.8 1188.3,190.8 C1194.1,190.8 1194.1,188.9 1200.0,188.9 L1200.0,204 L790.0,204Z" fill="url(#cpuFill)"/>
+<path d="M790.0,183.1 C795.9,183.1 795.9,178.2 801.7,178.2 C807.6,178.2 807.6,170.8 813.4,170.8 C819.3,170.8 819.3,173.7 825.1,173.7 C831.0,173.7 831.0,172.2 836.9,172.2 C842.7,172.2 842.7,176.0 848.6,176.0 C854.4,176.0 854.4,180.2 860.3,180.2 C866.1,180.2 866.1,177.8 872.0,177.8 C877.9,177.8 877.9,180.5 883.7,180.5 C889.6,180.5 889.6,177.5 895.4,177.5 C901.3,177.5 901.3,181.4 907.1,181.4 C913.0,181.4 913.0,184.9 918.9,184.9 C924.7,184.9 924.7,188.0 930.6,188.0 C936.4,188.0 936.4,190.4 942.3,190.4 C948.1,190.4 948.1,198.1 954.0,198.1 C959.9,198.1 959.9,197.0 965.7,197.0 C971.6,197.0 971.6,190.8 977.4,190.8 C983.3,190.8 983.3,183.7 989.1,183.7 C995.0,183.7 995.0,181.7 1000.9,181.7 C1006.7,181.7 1006.7,180.3 1012.6,180.3 C1018.4,180.3 1018.4,175.7 1024.3,175.7 C1030.1,175.7 1030.1,182.3 1036.0,182.3 C1041.9,182.3 1041.9,176.6 1047.7,176.6 C1053.6,176.6 1053.6,178.6 1059.4,178.6 C1065.3,178.6 1065.3,176.4 1071.1,176.4 C1077.0,176.4 1077.0,173.5 1082.9,173.5 C1088.7,173.5 1088.7,171.0 1094.6,171.0 C1100.4,171.0 1100.4,169.4 1106.3,169.4 C1112.1,169.4 1112.1,178.5 1118.0,178.5 C1123.9,178.5 1123.9,182.0 1129.7,182.0 C1135.6,182.0 1135.6,187.2 1141.4,187.2 C1147.3,187.2 1147.3,192.1 1153.1,192.1 C1159.0,192.1 1159.0,191.2 1164.9,191.2 C1170.7,191.2 1170.7,192.8 1176.6,192.8 C1182.4,192.8 1182.4,190.8 1188.3,190.8 C1194.1,190.8 1194.1,188.9 1200.0,188.9" fill="none" stroke="#338ced" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="1400" stroke-dashoffset="1400"><animate attributeName="stroke-dashoffset" from="1400" to="0" dur="2.6s" fill="freeze"/></path>
+<circle cx="1200.0" cy="188.9" r="4" fill="#338ced" stroke="#10131a" stroke-width="2"/>
+<rect x="776" y="226" width="136" height="98" rx="12" fill="#13161d" stroke="#323846" stroke-opacity=".9"/>
+<text x="790" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9c9c9c" text-anchor="start">Memory</text>
+<circle cx="818" cy="288" r="24" fill="none" stroke="#212633" stroke-width="7"/>
+<circle cx="818" cy="288" r="24" fill="none" stroke="#00a888" stroke-width="7" stroke-linecap="round" stroke-dasharray="95.0 150.8" transform="rotate(-90 818 288)"/>
+<text x="818" y="292.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#efefef" text-anchor="middle">63%</text>
+<text x="852" y="284" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#efefef" text-anchor="start">10.1 GB</text>
+<text x="852" y="302" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7180" text-anchor="start">of 16 GB</text>
+<rect x="924" y="226" width="150" height="98" rx="12" fill="#13161d" stroke="#323846" stroke-opacity=".9"/>
+<text x="938" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9c9c9c" text-anchor="start">Network</text>
+<text x="1060" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#6b7180" text-anchor="end">en0</text>
+<path d="M938.0,296.1 C940.7,296.1 940.7,297.1 943.3,297.1 C946.0,297.1 946.0,299.4 948.6,299.4 C951.3,299.4 951.3,298.3 953.9,298.3 C956.6,298.3 956.6,298.9 959.2,298.9 C961.9,298.9 961.9,301.4 964.5,301.4 C967.2,301.4 967.2,297.7 969.8,297.7 C972.5,297.7 972.5,295.2 975.1,295.2 C977.8,295.2 977.8,298.4 980.4,298.4 C983.1,298.4 983.1,297.5 985.7,297.5 C988.4,297.5 988.4,297.2 991.0,297.2 C993.7,297.2 993.7,292.5 996.3,292.5 C999.0,292.5 999.0,289.6 1001.7,289.6 C1004.3,289.6 1004.3,292.3 1007.0,292.3 C1009.6,292.3 1009.6,286.3 1012.3,286.3 C1014.9,286.3 1014.9,291.1 1017.6,291.1 C1020.2,291.1 1020.2,292.1 1022.9,292.1 C1025.5,292.1 1025.5,288.9 1028.2,288.9 C1030.8,288.9 1030.8,293.2 1033.5,293.2 C1036.1,293.2 1036.1,293.3 1038.8,293.3 C1041.4,293.3 1041.4,299.1 1044.1,299.1 C1046.7,299.1 1046.7,297.0 1049.4,297.0 C1052.0,297.0 1052.0,293.7 1054.7,293.7 C1057.3,293.7 1057.3,292.8 1060.0,292.8" fill="none" stroke="#e76624" stroke-width="2" stroke-linecap="round"/>
+<path d="M938.0,281.5 C940.7,281.5 940.7,283.4 943.3,283.4 C946.0,283.4 946.0,281.4 948.6,281.4 C951.3,281.4 951.3,280.4 953.9,280.4 C956.6,280.4 956.6,279.6 959.2,279.6 C961.9,279.6 961.9,280.0 964.5,280.0 C967.2,280.0 967.2,276.5 969.8,276.5 C972.5,276.5 972.5,271.9 975.1,271.9 C977.8,271.9 977.8,272.2 980.4,272.2 C983.1,272.2 983.1,270.4 985.7,270.4 C988.4,270.4 988.4,275.0 991.0,275.0 C993.7,275.0 993.7,272.9 996.3,272.9 C999.0,272.9 999.0,271.4 1001.7,271.4 C1004.3,271.4 1004.3,266.3 1007.0,266.3 C1009.6,266.3 1009.6,264.6 1012.3,264.6 C1014.9,264.6 1014.9,266.8 1017.6,266.8 C1020.2,266.8 1020.2,268.0 1022.9,268.0 C1025.5,268.0 1025.5,266.3 1028.2,266.3 C1030.8,266.3 1030.8,271.2 1033.5,271.2 C1036.1,271.2 1036.1,271.6 1038.8,271.6 C1041.4,271.6 1041.4,275.1 1044.1,275.1 C1046.7,275.1 1046.7,279.1 1049.4,279.1 C1052.0,279.1 1052.0,283.7 1054.7,283.7 C1057.3,283.7 1057.3,280.9 1060.0,280.9" fill="none" stroke="#00a888" stroke-width="2" stroke-linecap="round"/>
+<rect x="1086" y="226" width="128" height="98" rx="12" fill="#13161d" stroke="#323846" stroke-opacity=".9"/>
+<text x="1100" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#9c9c9c" text-anchor="start">Security</text>
+<circle cx="1105" cy="268" r="4" fill="#0aac23"/>
+<text x="1116" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">SIP</text>
+<text x="1200" y="272" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#53c556" text-anchor="end">on</text>
+<circle cx="1105" cy="287" r="4" fill="#0aac23"/>
+<text x="1116" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">FileVault</text>
+<text x="1200" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#53c556" text-anchor="end">on</text>
+<circle cx="1105" cy="306" r="4" fill="#0aac23"/>
+<text x="1116" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#efefef" text-anchor="start">Firewall</text>
+<text x="1200" y="310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#53c556" text-anchor="end">on</text>
+</g>
+<rect x=".5" y=".5" width="1279" height="379" rx="18" fill="none" stroke="#323846"/>
+</svg>
