@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img alt="version 0.3.0" src="https://img.shields.io/badge/version-0.3.0-338ced?style=flat-square">
+  <img alt="version 0.4.0" src="https://img.shields.io/badge/version-0.4.0-338ced?style=flat-square">
   <img alt="CLI: Python 3.10+" src="https://img.shields.io/badge/CLI-Python%203.10%2B-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="daemon: Python 3.9, stdlib only" src="https://img.shields.io/badge/daemon-Python%203.9%20%C2%B7%20stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="target: macOS" src="https://img.shields.io/badge/target-macOS-111111?style=flat-square&logo=apple&logoColor=white">
@@ -94,9 +94,23 @@
 > [!NOTE]
 > The Mac needs **Remote Login** turned on (System Settings > General > Sharing), SSH key auth for your user, and Apple's `/usr/bin/python3` from the Command Line Tools (3.9 or newer). The daemons use only the standard library, so nothing else is installed on the Mac. macctl is developed against macOS 27.2 on Apple Silicon.
 
+Install the CLI on your computer (Linux or macOS, Python 3.10+):
+
 ```sh
-# download mac-manager-v<version>.zip from Releases and unzip it, then:
-uv tool install ./macctl-<version>-py3-none-any.whl   # or: pipx install …
+curl -fsSL https://github.com/glizzy5oblin/mac-manager/releases/latest/download/install.sh | sh
+```
+
+The installer uses uv or pipx if you have one, and otherwise puts the single-file `macctl.pyz` in `~/.local/bin`. It checks every download against the release's `SHA256SUMS`. To do it by hand instead, take an asset from the [latest release](https://github.com/glizzy5oblin/mac-manager/releases/latest):
+
+| Asset | Install |
+|---|---|
+| `macctl-<version>-py3-none-any.whl` | `uv tool install ./macctl-<version>-py3-none-any.whl` or `pipx install ./macctl-<version>-py3-none-any.whl` |
+| `macctl.pyz` (one file, rich bundled) | `install -m 755 macctl.pyz ~/.local/bin/macctl` |
+| `SHA256SUMS` | `sha256sum -c SHA256SUMS --ignore-missing` |
+
+Then point it at the Mac:
+
+```sh
 macctl config set host <mac-ip>
 macctl config set user <mac-user>
 macctl doctor                           # SSH, daemons, token, root access
@@ -251,5 +265,5 @@ flowchart LR
 <p align="center">
   <br>
   <img src="docs/assets/icon.svg" alt="" width="40"><br>
-  <sub>macctl 0.3.0 · Python + rich on your computer · stdlib Python 3.9 and vanilla JS on the Mac</sub>
+  <sub>macctl 0.4.0 · Python + rich on your computer · stdlib Python 3.9 and vanilla JS on the Mac</sub>
 </p>

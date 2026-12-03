@@ -1,17 +1,50 @@
 # Changelog
 
-## Unreleased
+## v0.4.0 - 2026-12-03
 
-### Added
+The first public release of macctl: a CLI on your computer and a live web panel served by a small daemon on the Mac, for running a MacBook headless over SSH.
+
+### Getting started
+
+**On the Mac:** turn on Remote Login (System Settings > General > Sharing), set up SSH key auth for your user, and make sure Apple's `/usr/bin/python3` is there (Command Line Tools, 3.9 or newer). Nothing else is installed on the Mac.
+
+**On your computer** (Linux or macOS, Python 3.10+):
+
+```sh
+curl -fsSL https://github.com/glizzy5oblin/mac-manager/releases/latest/download/install.sh | sh
+macctl config set host <mac-ip>
+macctl config set user <mac-user>
+macctl doctor                  # checks SSH, daemons, token and root access
+macctl daemon install --root   # first time only; asks for sudo on the Mac
+macctl panel --open            # signs you in to the web panel
+```
+
+For the panel's Screen and Files views, grant `/usr/bin/python3` **Screen Recording**, **Accessibility** and **Full Disk Access** in System Settings > Privacy & Security. The Permissions view shows which are missing.
+
+### Downloads
+
+| File | Use it for |
+|---|---|
+| `install.sh` | The one-line install above. Uses uv or pipx if you have one, otherwise installs `macctl.pyz`. Checks every download against `SHA256SUMS`. |
+| `macctl-0.4.0-py3-none-any.whl` | `uv tool install ./macctl-0.4.0-py3-none-any.whl` or `pipx install ./macctl-0.4.0-py3-none-any.whl` |
+| `macctl.pyz` | One file with its dependency bundled: `install -m 755 macctl.pyz ~/.local/bin/macctl` |
+| `SHA256SUMS` | `sha256sum -c SHA256SUMS --ignore-missing` |
+
+### New since 0.3.0
+
+**Added**
+
 - **Permissions** view and an Overview "Needs attention" list (`attention.py`): missing macOS grants, SIP, FileVault, Gatekeeper, firewall, full disks, low battery, throttling, failed launchd jobs. Remote Login can be switched from the panel (`sys.remotelogin`).
 - **Network History** tab (`events.py`): the daemon records changes of interface, IP, router and MAC, Mac restarts and daemon starts every 20 s into `~/.macctl/events.jsonl` (`GET /api/events`).
 - **Command palette search**: processes, services, listening ports and files, plus a "who is this" line (`who.py`, `GET /api/who`, `GET /api/search/files`).
 - **Services > Debloat** (`debloat.py`, `svc.debloat`, `svc.debloat_system`): groups of macOS background jobs that can be disabled and restored. With SIP on, running Apple jobs cannot be stopped, so a disable applies at the next login or restart (the result says so). Protected jobs (SSH, macctl, screen sharing, Wi-Fi, Bluetooth, audio, login) are rejected on the server.
 
-### Changed
+**Changed**
+
 - Navigation regrouped (Monitor, Control, Data, Machine, Security & access, Internals, Panel). Apps and Homebrew are now **Software**; Power and System info are now **Hardware**. The old `#/apps`, `#/brew`, `#/power` and `#/system` links and the `g b`, `g w`, `g i` shortcuts still work.
 
-### Fixed
+**Fixed**
+
 - The panel told you to grant privacy permissions to the Python.app; macOS checks `/usr/bin/python3` (`remote.tcc_app`).
 
 ## v0.3.0 - 2026-12-02
